@@ -1,0 +1,33 @@
+body {
+    border: 0;
+    margin: 0;
+}
+
+.titulo {
+    background-color: aqua;
+    color: blueviolet;
+    font-family: Arial;
+    font-size: 30px;
+}
+
+.tabla {
+    border: 30px;
+    margin: 20px;
+}
+
+th {
+    background-color: chartreuse;
+}
+
+td {
+    background-color: rgb(106, 106, 128);
+}
+
+.lista{
+    border: 30px;
+    margin: 20px;
+}
+
+footer{
+    background-color: burlywood;
+}
